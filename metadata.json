@@ -1,0 +1,5 @@
+{
+  "name": "Storybook Extractor & Compressor",
+  "description": "Extract, organize, and compress storybooks from exported Gemini chats for easy upload to Gumroad and X.",
+  "requestFramePermissions": []
+}
